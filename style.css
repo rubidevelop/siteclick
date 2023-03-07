@@ -2091,6 +2091,7 @@ RESPONSIVE
 @media(max-width:550px) {
     .btn-wrapper .btn {
         display: block;
+        width: 100%;
     }
     .callout .lead,
     .tagline-message h3 {
