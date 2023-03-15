@@ -1875,6 +1875,7 @@ BUTTONS
     padding: 13px 40px;
     text-align: center;
     white-space: nowrap;
+    margin: 1px;
 }
 
 .btn:hover,
@@ -2238,6 +2239,7 @@ RESPONSIVE
     background: #6B8068;
     border: 1px solid #6B8068;
     color: #fff !important;
+    cursor: pointer;
 }
 .pricing-table-divider {
     display: block;
@@ -2341,6 +2343,7 @@ RESPONSIVE
     width: 100%;
     height: auto;
 }
+
 
 /*--------------------------------------------------------------
 Preloader
@@ -2446,7 +2449,7 @@ body {
     visibility: visible;
 
     /* Добавляем затемнение */
-    background: rgba(18,18,18,0.64);
+    background: rgb(18, 18, 18);
 
     /* Добавляем плавный переход */
     transition: opacity 1s, visibility 0s 0s;
